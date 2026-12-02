@@ -1,0 +1,55 @@
+Arrays Project – AI Usage Documentation
+
+Project Overview
+
+This project contains two Python programs: a Movie Rating System and a Weekly Temperature Tracker. Both programs demonstrate my understanding of arrays, functions, loops, user input, and error handling.
+
+AI Usage
+
+Throughout this project, I used ChatGPT as a learning and coding resource to help me understand programming concepts, troubleshoot errors, and improve the functionality of my programs.
+
+Movie Rating System
+
+I used AI to help with:
+
+Creating and accessing arrays.
+
+Understanding array indexes.
+
+Calculating average movie ratings.
+
+Updating existing movie ratings.
+
+Validating user input.
+
+Creating loops that allow multiple reviews and updates.
+
+Understanding functions and proper indentation.
+
+Weekly Temperature Tracker
+
+I used AI to help with:
+
+Storing seven temperatures in an array.
+
+Using loops to collect user input.
+
+Accessing temperatures by day.
+
+Calculating the weekly average temperature.
+
+Handling invalid numbers and day selections.
+
+Additional AI Assistance
+
+AI also provided code examples, generated portions of the code, helped organize the programs, and explained individual lines of code.
+
+AI Resource
+
+ChatGPT by OpenAI
+
+https://chatgpt.com/
+
+Learning Reflection
+
+Using AI helped me develop a better understanding of arrays, functions, loops, and error handling. It also helped me understand how different sections of a program work together and how to troubleshoot programming errors independently.
